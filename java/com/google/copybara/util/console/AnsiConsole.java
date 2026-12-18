@@ -86,7 +86,7 @@ public final class AnsiConsole implements Console {
         + RED.write("a")
         + BLUE.write("r")
         + RED.write("a")
-        + " source mover (Version: " + version + ")"
+        + " source mover (version " + version + ")"
     );
   }
 

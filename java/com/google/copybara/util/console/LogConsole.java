@@ -61,7 +61,7 @@ public class LogConsole implements Console {
 
   @Override
   public void startupMessage(String version) {
-    output.println("Copybara (Version: " + version + ")");
+    output.println("Copybara (version " + version + ")");
   }
 
   @Override
