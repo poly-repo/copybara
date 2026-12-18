@@ -265,7 +265,7 @@ public class ConsoleTest {
     console.startupMessage("v1");
     String output = out.toString(StandardCharsets.UTF_8);
     assertThat(output).contains("\n ███████████████████\n");
-    assertThat(output).contains("source mover (Version: v1)");
+    assertThat(output).contains("source mover (version v1)");
   }
 
   @Test
