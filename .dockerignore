@@ -1,1 +1,2 @@
+# Exclude root-level Dockerfiles from the build context.
 /*Dockerfile
